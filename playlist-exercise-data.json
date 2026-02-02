@@ -1,0 +1,193 @@
+{
+  "playlists": [
+    {
+      "id": 1,
+      "name": "Chill Vibes",
+      "description": "A collection of relaxing tracks to unwind and chill.",
+      "tracks": [
+        {
+          "id": 1,
+          "title": "Lo-fi Beats",
+          "artist": "Chillhop Music",
+          "album": "Lo-fi Essentials",
+          "duration": 165
+        },
+        {
+          "id": 2,
+          "title": "Dreamy Nights",
+          "artist": "Sleepyhead",
+          "album": "Nighttime Serenade",
+          "duration": 252
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Workout Power",
+      "description": "High-energy beats to fuel your workouts.",
+      "tracks": [
+        {
+          "id": 3,
+          "title": "Pump It Up",
+          "artist": "DJ Energy",
+          "album": "Gym Anthems",
+          "duration": 168
+        },
+        {
+          "id": 4,
+          "title": "Run Fast",
+          "artist": "The Pulse",
+          "album": "Marathon Mix",
+          "duration": 230
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Party Hits",
+      "description": "Get the party started with these upbeat tracks.",
+      "tracks": [
+        {
+          "id": 5,
+          "title": "Dance Floor",
+          "artist": "Club Stars",
+          "album": "Party Anthems",
+          "duration": 170
+        },
+        {
+          "id": 6,
+          "title": "Turn It Up",
+          "artist": "DJ Blast",
+          "album": "Club Nights",
+          "duration": 260
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Focus Mode",
+      "description": "Instrumental music to help you concentrate.",
+      "tracks": [
+        {
+          "id": 7,
+          "title": "Deep Focus",
+          "artist": "Ambient Masters",
+          "album": "Work Rhythms",
+          "duration": 155
+        },
+        {
+          "id": 8,
+          "title": "Steady Mind",
+          "artist": "Piano Waves",
+          "album": "Concentration Tracks",
+          "duration": 285
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Road Trip",
+      "description": "Fun and lively songs for your next adventure.",
+      "tracks": [
+        {
+          "id": 9,
+          "title": "Highway Tunes",
+          "artist": "Open Roads",
+          "album": "Travel Beats",
+          "duration": 285
+        },
+        {
+          "id": 10,
+          "title": "City Lights",
+          "artist": "Nomad Sounds",
+          "album": "Urban Escapes",
+          "duration": 231
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Morning Boost",
+      "description": "Feel-good songs to kickstart your day.",
+      "tracks": [
+        {
+          "id": 11,
+          "title": "Sunny Days",
+          "artist": "Bright Tunes",
+          "album": "Morning Bliss",
+          "duration": 195
+        },
+        {
+          "id": 12,
+          "title": "Wake Up Call",
+          "artist": "Energetic Beats",
+          "album": "Morning Boost",
+          "duration": 201
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Jazz Night",
+      "description": "Smooth jazz to set the mood.",
+      "tracks": [
+        {
+          "id": 13,
+          "title": "Cool Breeze",
+          "artist": "Jazz Quartet",
+          "album": "Evening Jazz",
+          "duration": 205
+        },
+        {
+          "id": 14,
+          "title": "Night Groove",
+          "artist": "Smooth Sax",
+          "album": "Jazz Moods",
+          "duration": 215
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Classical Essentials",
+      "description": "Timeless pieces from the great composers.",
+      "tracks": [
+        {
+          "id": 15,
+          "title": "Fur Elise",
+          "artist": "Beethoven",
+          "album": "Piano Classics",
+          "duration": 192
+        },
+        {
+          "id": 16,
+          "title": "Clair de Lune",
+          "artist": "Debussy",
+          "album": "Moonlight Melodies",
+          "duration": 230
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Throwback 90s",
+      "description": "Hits from the 90s to bring back nostalgia.",
+      "tracks": [
+        {
+          "id": 17,
+          "title": "Wannabe",
+          "artist": "Spice Girls",
+          "album": "Spice",
+          "duration": 203
+        },
+        {
+          "id": 18,
+          "title": "Smells Like Teen Spirit",
+          "artist": "Nirvana",
+          "album": "Nevermind",
+          "duration": 320
+        }
+      ]
+    }
+  ]
+}
