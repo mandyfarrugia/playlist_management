@@ -1,9 +1,10 @@
 import { TrackDto } from './../../../dtos/track.dto';
 import { Component, Input } from '@angular/core';
+import { SecondsToMinutesAndSecondsPipe } from '../../pipes/seconds-to-minutes-and-seconds-pipe';
 
 @Component({
   selector: 'single-track',
-  imports: [],
+  imports: [SecondsToMinutesAndSecondsPipe],
   templateUrl: './single-track.html',
   styleUrl: './single-track.css',
 })
