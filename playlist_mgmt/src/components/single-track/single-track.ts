@@ -1,6 +1,7 @@
 import { TrackDto } from './../../../dtos/track.dto';
-import { Component, Input } from '@angular/core';
+import { Component, EventEmitter, Input, Output } from '@angular/core';
 import { SecondsToMinutesAndSecondsPipe } from '../../pipes/seconds-to-minutes-and-seconds-pipe';
+import { TrackService } from '../../services/track-service';
 
 @Component({
   selector: 'single-track',
@@ -11,4 +12,10 @@ import { SecondsToMinutesAndSecondsPipe } from '../../pipes/seconds-to-minutes-a
 export class SingleTrack {
   @Input({required:true})
   track?: TrackDto;
+
+  constructor(private trackService: TrackService) {}
+
+  onClick() {
+    this.trackService.changeCurrentTrack(this.track?.title);
+  }
 }

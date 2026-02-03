@@ -1,8 +1,17 @@
 <div class="container mt-3">
+  <header-component [playlists]="this.playlists()"></header-component>
   <h1>Playlist Management</h1>
+  <div class="card mt-3">
+    <div class="card-body">
+      <p class="card-text">{{ this.currentPlayingTrack ? `Track currently playing: ${this.currentPlayingTrack}` : "Still quiet over here.." }}</p>
+    </div>
+  </div>
+  <hr>
   @for(playlist of this.playlists(); track playlist.id) {
     <single-playlist [playlist]="playlist"></single-playlist>
   } @empty {
-    <p>No playlists found!</p>
+    <div class="alert alert-warning" role="alert">
+      <span>No playlists found!</span>
+    </div>
   }
 </div>

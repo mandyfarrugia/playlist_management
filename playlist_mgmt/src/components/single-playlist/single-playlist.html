@@ -2,6 +2,7 @@
   <div class="card-body">
     <h2 class="card-title">{{ playlist?.name }}</h2>
     <p>{{ playlist?.description }}</p>
+    <hr>
     <h3 class="card-subtitle">Tracks</h3>
     @for(track of playlist?.tracks; track track.id) {
       <single-track [track]="track"></single-track>
