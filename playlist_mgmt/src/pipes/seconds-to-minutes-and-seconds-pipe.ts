@@ -1,14 +1,14 @@
 import { Pipe, PipeTransform } from '@angular/core';
 
 @Pipe({
-  name: 'secondsToMinutesAndSeconds',
+  name: 'durationInMinutesAndSeconds',
 })
 export class SecondsToMinutesAndSecondsPipe implements PipeTransform {
-  transform(value: number | undefined): string | undefined {
-    if(!value) return 'No duration available!';
-    const totalMinutes = value / 60;
-    const wholeMinutes = Math.floor(totalMinutes);
-    const remainingSeconds = Math.floor((totalMinutes - wholeMinutes) * 60);
+  transform(value: number | undefined): string {
+    if(!value) return 'No duration available due to incorrect parameters...';
+    const totalMinutes: number = value / 60;
+    const wholeMinutes: number = Math.floor(totalMinutes);
+    const remainingSeconds: number = Math.floor((totalMinutes - wholeMinutes) * 60);
     return `${wholeMinutes}:${remainingSeconds.toString().padStart(2, '0')}`;
   }
 }
