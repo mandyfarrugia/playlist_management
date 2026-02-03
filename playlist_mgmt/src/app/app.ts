@@ -3,10 +3,11 @@ import { RouterOutlet } from '@angular/router';
 import { PlaylistDto } from '../../dtos/playlist.dto';
 import { PlaylistService } from '../services/playlist-service';
 import { HttpErrorResponse } from '@angular/common/http';
+import { SinglePlaylist } from "../components/single-playlist/single-playlist";
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [RouterOutlet, SinglePlaylist],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

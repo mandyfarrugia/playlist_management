@@ -1,6 +1,8 @@
 <div class="container mt-3">
-  <h1>Bootstrap installation successful.</h1>
+  <h1>Playlist Management</h1>
   @for(playlist of this.playlists(); track playlist.id) {
-    <p>{{ playlist.id }}</p>
+    <single-playlist [playlist]="playlist"></single-playlist>
+  } @empty {
+    <p>No playlists found!</p>
   }
 </div>

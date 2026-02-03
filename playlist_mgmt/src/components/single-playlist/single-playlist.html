@@ -1,0 +1,8 @@
+<div class="card">
+  <div class="card-body">
+    <p>{{ playlist?.description }}</p>
+    @for(track of playlist?.tracks; track track.id) {
+      <single-track [track]="track"></single-track>
+    }
+  </div>
+</div>
